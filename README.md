@@ -12,7 +12,7 @@ Maps where Edmonton is growing, what its land pays in tax, and how both relate t
 **alberta-cropmap** (in progress)<br>
 10 m crop-type maps of Alberta from Sentinel-2 imagery, to be tested on years and regions the model hasn't seen.
 
-**[ets-bus-board](https://github.com/setab-as/ets-bus-board)** · [Browser demo](https://bus-board-mock.vercel.app)<br>
+**[ets-bus-board](https://github.com/setab-as/ets-bus-board)**
 A wall-mounted Edmonton Transit departure sign on an ESP32 touchscreen.
 
 ## Tools
