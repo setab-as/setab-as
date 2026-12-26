@@ -10,9 +10,9 @@ Computer Science student at the University of Alberta, based in Edmonton. I work
 Maps where Edmonton is growing, what its land pays in tax, and how both relate to the LRT.
 
 **alberta-cropmap** (in progress)<br>
-10 m crop-type maps of Alberta from Sentinel-2 imagery, to be tested on years and regions the model hasn't seen.
+Aims to map which crop is growing in each 10 m square of Alberta farmland, using satellite images from April to October. The main test is whether it still works in a new year and a different region.
 
-**[ets-bus-board](https://github.com/setab-as/ets-bus-board)**
+**[ets-bus-board](https://github.com/setab-as/ets-bus-board)**<br>
 A wall-mounted Edmonton Transit departure sign on an ESP32 touchscreen.
 
 ## Tools
