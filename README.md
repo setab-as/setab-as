@@ -12,7 +12,7 @@ Maps where Edmonton is growing, what its land pays in tax, and how both relate t
 **[ets-bus-board](https://github.com/setab-as/ets-bus-board)**<br>
 A wall-mounted Edmonton Transit departure sign on an ESP32 touchscreen.
 
-**[showdown-coach](https://github.com/setab-as/showdown-coach)** · [Sample report](https://github.com/setab-as/showdown-coach/blob/main/docs/sample-report.png)
+**[showdown-coach](https://github.com/setab-as/showdown-coach)** · [Sample report](https://github.com/setab-as/showdown-coach/blob/main/docs/sample-report.png)<br>
 Reads your Pokémon Showdown replays and reports the mistakes you keep making.
 
 ## Tools
